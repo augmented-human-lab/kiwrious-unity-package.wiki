@@ -5,6 +5,6 @@
 3. Test all sensors on both platforms
 4. (If above steps completed without errors) Increment version code inside manifest.json
 5. Update version code inside README.md
-6. Open a pull request get it reviewed
-7. If your pull request is approved, go ahead and merge
-8. Create a release with the same version code
+6. Open a pull request and get it reviewed
+7. Once approved, go ahead and merge
+8. Create a release using same version code
